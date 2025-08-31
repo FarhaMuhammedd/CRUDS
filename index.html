@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <section class="bg-info w-75 mx-auto p-3 rounded-3">
+        <h2 class="text-center">CRUD Operations</h2>
+        <div class="form-floating mb-3">
+            <input type="text" class="form-control" id="productName" placeholder="product Name">
+            <label for="productName">product Name</label>
+            <p id="alerNametMsg" class="alert alert-danger d-none">Name must start with capital letter. min 3 characters, max 10 characters.</p>
+        </div>
+
+        <div class="form-floating mb-3">
+            <input type="number" class="form-control" id="productPrice" placeholder="product Price" required>
+            <label for="productPrice">product Price</label>
+        </div>
+        <div class="form-floating mb-3">
+            <input type="text" class="form-control" id="productCategory" placeholder="product Category">
+            <label for="productCategory">product Category</label>
+            <p id="alerCategorytMsg" class="alert alert-danger d-none">Category must be min 3 characters, max 20 characters.</p>
+        </div>
+        <div class="form-floating mb-3">
+            <textarea style="height: 100px;" class="form-control" id="productDescription" placeholder="product Description"></textarea>
+            <label for="productDescription">product Description</label>
+            <p id="alertDescMsg" class="alert alert-danger d-none">Name must start with capital letter. min 3 characters, max 40 characters.</p>
+        </div>
+        <div class="form-floating mb-3">
+            <input type="file" class="form-control" id="productImg" placeholder="product Image">
+            <label for="productImg">product Image</label>
+        </div>
+        <button id="subBtn" class="btn btn-primary">Add Product</button>
+    </section>
+    <section class="my-5">
+        <div class="container">
+            <input id="productSearch" type="search" class="form-control w-50 mx-auto my-4" placeholder="Search...">
+            <div class="row g-3" id="rowData">
+                <!-- <div class="my-card col-md-6 col-lg-4 col-xl-3">
+                    <div class="inner shadow-lg rounded-3 overflow-hidden">
+                        <img class="w-100" src="images/img3.png" alt="card image">
+                        <div class="p-2">
+                            <span class="badge text-bg-info">Info</span>
+                            <h5>product Name: </h5>
+                            <p>Price: </p>
+                            <p>Category: </p>
+                            <p>Description: </p>
+                        </div>
+                        <div class="border-top bg-body-tertiary p-2 d-flex justify-content-center gap-2">
+                            <button class="btn btn-outline-warning">Update <i class="fa-solid fa-pen-to-square"></i></button>
+                            <button id="delBtn" class="btn btn-outline-danger">Delete <i class="fa-solid fa-trash"></i></button>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
